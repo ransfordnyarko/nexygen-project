@@ -1,0 +1,4 @@
+nexyvenv/
+scope1_model.pkl
+scope2_model.pkl
+__pycache__/
